@@ -1,0 +1,5 @@
+.playwright-mcp/
+*.zip
+.vscode/
+node_modules/
+.DS_Store

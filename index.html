@@ -1,0 +1,40 @@
+﻿<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>Lira • Biblioteca Ipê</title>
+<link rel="stylesheet" href="src/style.css">
+<header><div><svg width="34" height="32" viewBox="0 0 34 32" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 9Q10 4 2 5V25Q10 24 17 29Q24 24 32 25V5Q24 4 17 9V29"/></svg>Biblioteca Ipê <small>Ambiente de demonstração</small></div></header>
+<main>
+<aside>
+<svg viewBox="0 0 300 180" aria-hidden="true" stroke="#183f36" stroke-width="3" stroke-linejoin="round">
+<circle cx="138" cy="87" r="78" stroke="none" fill="#f6cf79"/>
+<path d="M13 162H288M214 116Q206 67 245 24M219 85Q192 64 199 36Q226 47 219 85M225 57Q224 20 251 15Q250 40 225 57M217 93Q238 62 266 68Q248 94 217 93" fill="#709c76"/>
+<path d="M193 105H244L237 162H201Z" fill="#dd744c"/>
+<path d="M39 132H174V162H39Q20 146 39 132Z" fill="#3b7464"/>
+<path d="M168 137H48Q36 147 48 157H168" fill="#fff9ed"/>
+<path d="M63 101H186Q204 116 186 131H63Z" fill="#dd744c"/>
+<path d="M69 107H174Q186 116 174 125H69" fill="#fff9ed"/>
+<path d="M37 76H153V101H37Q21 89 37 76Z" fill="#fffbef"/>
+<path d="M60 76V93L68 87L76 93V76" fill="#dd744c"/>
+<path d="M101 46V64M92 55H110M40 26V42M32 34H48" stroke-linecap="round"/>
+</svg>
+<p class="eyebrow">GUIA DO LEITOR</p>
+<h1>Converse <br>com a Lira.</h1>
+<p>Consulte as regras da nossa biblioteca fictícia e descubra o que fazer a seguir.</p>
+<details><summary>Manual da biblioteca</summary><div id="manual"></div></details>
+</aside>
+<section aria-label="Conversa">
+<nav><b>Lira</b><span id="status">Busca local</span><button id="reset">↻ Nova conversa</button></nav>
+<div id="chat" role="log" aria-live="polite"></div>
+<div id="atalhos"></div>
+<form><input aria-label="Sua dúvida" placeholder="Escreva sua dúvida…" maxlength="350" required autocomplete="off"><button aria-label="Enviar">↑</button></form>
+<footer><label><input type="checkbox" id="llm"> Usar Ollama local</label><span>Evite enviar dados pessoais.</span></footer>
+</section>
+</main>
+<script src="data/manual.js"></script>
+<script src="src/lira.js"></script>
+<script src="src/chat.js"></script>
+</html>
+
+
