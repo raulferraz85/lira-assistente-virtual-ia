@@ -1,0 +1,36 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f6f4eb;color:#163e35;font:16px/1.55 system-ui,sans-serif}
+header{border-bottom:1px solid #dcded2}
+header div,main{width:min(1100px,91%);margin:auto;display:flex;align-items:center;gap:14px}
+header div{height:80px;font:bold 24px Georgia}
+small,footer{font:13px system-ui;color:#536b62;margin-left:auto}
+main{align-items:flex-start;justify-content:space-between;padding:6vh 0;gap:6%}
+aside{width:31%;padding-top:2vh}
+aside svg{width:85%;max-width:290px}
+.eyebrow{font-weight:700;letter-spacing:2px;color:#a44727;font-size:12px;margin:26px 0 12px}
+h1{font:normal clamp(42px,5vw,66px)/1 Georgia;letter-spacing:-2px;margin:0}
+aside p{color:#48645b;font-size:17px}
+summary{cursor:pointer;font-weight:600;padding:14px 0;border-top:1px solid #d4dace}
+details p{font-size:15px}
+section{width:63%;background:white;border:1px solid #d8dfd7;border-radius:22px;box-shadow:0 12px 36px #2136250a;height:clamp(555px,74vh,820px);display:flex;flex-direction:column;padding:0 26px}
+nav,footer,form,#atalhos{display:flex;align-items:center;gap:10px}
+nav{border-bottom:1px solid #e4e8e2;padding:18px 0}
+nav b{font: bold 24px Georgia}
+nav span{font-size:12px;border-radius:16px;padding:4px 10px;background:#ecf4ea}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:1px solid #c2d5cb;background:white;font-size:14px;border-radius:24px;padding:8px 14px}
+button:hover{background:#ecf4ea}
+button:disabled{opacity:.55}
+nav button{margin-left:auto;border:none}
+#chat{overflow:auto;flex:1;padding:12px 0;overflow-wrap:anywhere}
+article{background:#f2f4ee;border-radius:4px 18px 18px 18px;width:fit-content;max-width:88%;padding:14px 18px;margin:12px 0}
+article small{display:block;margin-top:10px}
+.eu{background:#1a5448;color:white;margin-left:auto;border-radius:18px 4px 18px 18px}
+#atalhos{flex-wrap:wrap;gap:6px;margin:12px 0}
+form{padding:7px;border:1px solid #acc0b5;border-radius:16px}
+form:focus-within{outline:2px solid #327963}
+form input{flex:1;min-width:0;border:none;outline:none;padding:8px}
+form button{background:#184d41;color:white;font-size:24px;width:43px;height:43px;border:none;padding:0}
+form button:hover{background:#337667}
+footer{justify-content:space-between;margin:17px 0;font-size:12px}
+@media(max-width:760px){main{display:block;padding:18px 0}header div{height:60px;font-size:19px}header small{font-size:10px;max-width:100px}aside,section{width:100%;padding:0 13px}aside svg,aside br,.eyebrow{display:none}h1{font-size:31px;letter-spacing:-1px}h1 br{display:inline;content:" "}h1 br:after{content:" "}aside p{font-size:14px;margin:8px 0}summary{padding:8px 0;font-size:14px}section{height:72dvh;min-height:485px}nav{padding:10px 0}button{font-size:12px;padding:7px 9px}footer{font-size:10px}article{font-size:15px}}
